@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="Reminia — Private lifelog for moments &amp; people you never want to forget.">
+  <defs>
+    <clipPath id="clip-reminia-dark">
+      <rect x="1" y="1" width="418" height="208" rx="18"/>
+    </clipPath>
+    <linearGradient id="accent-reminia-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <radialGradient id="glow-reminia-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-reminia-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#clip-reminia-dark)">
+    <rect x="1" y="1" width="418" height="208" fill="#131922"/>
+    <circle cx="52" cy="22" r="115" fill="url(#glow-reminia-dark)"/>
+    <circle cx="385" cy="190" r="110" fill="url(#glow2-reminia-dark)"/>
+    <rect x="1" y="1" width="418" height="3.5" fill="url(#accent-reminia-dark)" opacity="0.9"/>
+  </g>
+
+  <rect x="1" y="1" width="418" height="208" rx="18" fill="none" stroke="#263244" stroke-width="1.2"/>
+
+  <!-- Icon Badge -->
+  <g transform="translate(24, 24)">
+    <rect width="38" height="38" rx="11" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(9, 9)">
+      <rect x="1.5" y="2.5" width="17" height="15" rx="3.5" fill="none" stroke="#34D399" stroke-width="1.65"/><circle cx="6.8" cy="7.5" r="1.6" fill="#34D399"/><path d="M3.5 15L8.2 10.6L11.5 13.5L14.2 11L17.2 14.5" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Title & Domain -->
+  <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3" fill="#F1F5F9">Reminia</text>
+  <text x="74" y="56.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11" font-weight="500" fill="#8A9BB0">reminia.app</text>
+
+  <!-- Subtle Top-Right Link Indicator -->
+  <g transform="translate(368, 28)">
+    <rect width="28" height="28" rx="14" fill="#1A2331" stroke="#2A384B" stroke-width="1"/>
+    <path d="M10.5 17.5L17.5 10.5M12.2 10.5H17.5V15.8" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- English Catch & Japanese Subcopy -->
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.1" font-weight="600" fill="#F1F5F9">Private lifelog for moments &amp; people you never want to forget.</text>
+  <text x="24" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#8A9BB0">大切な瞬間と人をカードで残す、自分だけの</text>
+  <text x="24" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#8A9BB0">思い出の宝箱（3×3スワイプ書き出し対応）</text>
+
+  <!-- Subtle divider -->
+  <line x1="24" y1="151" x2="396" y2="151" stroke="#212C3C" stroke-width="1"/>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(24, 164)">
+    <rect width="62" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="31.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Next.js</text>
+  </g>
+  <g transform="translate(92.5, 164)">
+    <rect width="82" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="41.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">TypeScript</text>
+  </g>
+  <g transform="translate(181.0, 164)">
+    <rect width="71" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="35.5" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Supabase</text>
+  </g>
+  <g transform="translate(258.5, 164)">
+    <rect width="57" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="28.5" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Gemini</text>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="VocaLock — Turn real English phrases into your phone's lock screen.">
+  <defs>
+    <clipPath id="clip-vocalock-dark">
+      <rect x="1" y="1" width="418" height="208" rx="18"/>
+    </clipPath>
+    <linearGradient id="accent-vocalock-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <radialGradient id="glow-vocalock-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-vocalock-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A5B4FC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#clip-vocalock-dark)">
+    <rect x="1" y="1" width="418" height="208" fill="#131922"/>
+    <circle cx="52" cy="22" r="115" fill="url(#glow-vocalock-dark)"/>
+    <circle cx="385" cy="190" r="110" fill="url(#glow2-vocalock-dark)"/>
+    <rect x="1" y="1" width="418" height="3.5" fill="url(#accent-vocalock-dark)" opacity="0.9"/>
+  </g>
+
+  <rect x="1" y="1" width="418" height="208" rx="18" fill="none" stroke="#263244" stroke-width="1.2"/>
+
+  <!-- Icon Badge -->
+  <g transform="translate(24, 24)">
+    <rect width="38" height="38" rx="11" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(9, 9)">
+      <rect x="4.5" y="1.5" width="11" height="17" rx="2.8" fill="none" stroke="#38BDF8" stroke-width="1.65"/><line x1="7.5" y1="6.5" x2="12.5" y2="6.5" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/><line x1="7.5" y1="10" x2="11.2" y2="10" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="15.2" r="1" fill="#38BDF8"/>
+    </g>
+  </g>
+
+  <!-- Title & Domain -->
+  <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3" fill="#F1F5F9">VocaLock</text>
+  <text x="74" y="56.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11" font-weight="500" fill="#8A9BB0">automatically-generated-lock-screen.vercel.app</text>
+
+  <!-- Subtle Top-Right Link Indicator -->
+  <g transform="translate(368, 28)">
+    <rect width="28" height="28" rx="14" fill="#1A2331" stroke="#2A384B" stroke-width="1"/>
+    <path d="M10.5 17.5L17.5 10.5M12.2 10.5H17.5V15.8" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- English Catch & Japanese Subcopy -->
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.1" font-weight="600" fill="#F1F5F9">Turn real English phrases into your phone's lock screen.</text>
+  <text x="24" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#8A9BB0">覚えたい生きた英語をロック画面に。</text>
+  <text x="24" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#8A9BB0">仲間とシェアして楽しく続ける単語アプリ</text>
+
+  <!-- Subtle divider -->
+  <line x1="24" y1="151" x2="396" y2="151" stroke="#212C3C" stroke-width="1"/>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(24, 164)">
+    <rect width="62" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="31.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Next.js</text>
+  </g>
+  <g transform="translate(92.5, 164)">
+    <rect width="59" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="29.5" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Prisma</text>
+  </g>
+  <g transform="translate(158.0, 164)">
+    <rect width="57" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="28.5" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">Gemini</text>
+  </g>
+  <g transform="translate(221.5, 164)">
+    <rect width="43" height="23" rx="11.5" fill="#1A2330" stroke="#2A374A" stroke-width="1"/>
+    <text x="21.5" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#C5D2E2">TTS</text>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Neo's Playground — Building what excites me, preserving what matters.">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="858" height="218" rx="21"/>
+    </clipPath>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4FBF8"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FF"/>
+    </linearGradient>
+    <radialGradient id="glow-mint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-peach" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="1" y="1" width="858" height="218" fill="url(#hero-bg)"/>
+    <circle cx="110" cy="24" r="190" fill="url(#glow-mint)"/>
+    <circle cx="755" cy="48" r="185" fill="url(#glow-sky)"/>
+    <circle cx="710" cy="205" r="150" fill="url(#glow-peach)"/>
+    <rect x="1" y="1" width="858" height="4" fill="url(#title-accent)" opacity="0.85"/>
+    <circle cx="684" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="708" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="732" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="756" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="780" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="804" cy="34" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="684" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="708" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="732" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="756" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="780" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="804" cy="58" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="684" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="708" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="732" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="756" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="780" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="804" cy="82" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="684" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="708" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="732" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="756" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="780" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="804" cy="106" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="684" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="708" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="732" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="756" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="780" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+    <circle cx="804" cy="130" r="1.5" fill="#D8E5DF" opacity="0.55"/>
+
+    <!-- Decorative cozy playground game-card motif on right -->
+    <g transform="translate(652, 46)">
+      <rect x="0" y="0" width="164" height="128" rx="18" fill="#FFFFFF" fill-opacity="0.82" stroke="#DCE8E2" stroke-width="1.2"/>
+      <!-- Mini window dots -->
+      <circle cx="18" cy="18" r="3.5" fill="#10B981" opacity="0.85"/>
+      <circle cx="30" cy="18" r="3.5" fill="#38BDF8" opacity="0.85"/>
+      <circle cx="42" cy="18" r="3.5" fill="#FB923C" opacity="0.85"/>
+      <text x="148" y="21.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="9.5" font-weight="600" fill="#6E7F91">LVL.99</text>
+      <line x1="14" y1="31" x2="150" y2="31" stroke="#ECF1EF" stroke-width="1"/>
+
+      <!-- Minimal cute controller illustration -->
+      <g transform="translate(36, 44)">
+        <rect x="0" y="6" width="92" height="46" rx="22" fill="#10B981" fill-opacity="0.13" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+        <!-- D-pad -->
+        <rect x="18" y="25" width="18" height="6" rx="2" fill="#10B981"/>
+        <rect x="24" y="19" width="6" height="18" rx="2" fill="#10B981"/>
+        <!-- Action buttons -->
+        <circle cx="67" cy="23" r="3.6" fill="#38BDF8"/>
+        <circle cx="75" cy="30" r="3.6" fill="#FB923C"/>
+        <circle cx="67" cy="37" r="3.6" fill="#818CF8"/>
+        <circle cx="59" cy="30" r="3.6" fill="#10B981"/>
+      </g>
+
+      <!-- Tiny status bar -->
+      <text x="82" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10" font-weight="600" fill="#6E7F91">CO-OP MODE: ON</text>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="858" height="218" rx="21" fill="none" stroke="#E3ECE8" stroke-width="1.2"/>
+
+  <!-- Top eyebrow pill -->
+  <g transform="translate(40, 26)">
+    <rect width="120" height="23" rx="11.5" fill="#E8F9F1" stroke="#C1EEDB" stroke-width="1"/>
+    <circle cx="14" cy="11.5" r="3.5" fill="#10B981"/>
+    <text x="24" y="15.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11" font-weight="600" fill="#0B875B">@minimalist-00</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="40" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#16202A">Neo's Playground</text>
+
+  <!-- Bilingual Subcopy -->
+  <text x="40" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="14.5" font-weight="500" fill="#4B5B6B">Building what excites me, preserving what matters.</text>
+  <text x="40" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.5" font-weight="400" fill="#6E7F91">心が動いた瞬間に、AIと遊ぶように形にする場所。</text>
+
+  <!-- Status Chips -->
+  <g transform="translate(40, 160)">
+    <rect width="106" height="28" rx="14" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1"/>
+    <g transform="translate(11, 8)"><path d="M6 1.2C3.9 1.2 2.2 2.85 2.2 4.9C2.2 7.55 6 10.9 6 10.9C6 10.9 9.8 7.55 9.8 4.9C9.8 2.85 8.1 1.2 6 1.2Z" fill="none" stroke="#10B981" stroke-width="1.35" stroke-linejoin="round"/><circle cx="6" cy="4.8" r="1.3" fill="#10B981"/></g>
+    <text x="28" y="18.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.5" font-weight="500" fill="#334155">Toronto, CA</text>
+  </g>
+  <g transform="translate(156, 160)">
+    <rect width="127" height="28" rx="14" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1"/>
+    <g transform="translate(11, 8)"><rect x="1.1" y="3.2" width="9.8" height="6.2" rx="2.7" fill="none" stroke="#818CF8" stroke-width="1.3"/><path d="M3.5 6.3H5.5M4.5 5.3V7.3" stroke="#818CF8" stroke-width="1.2" stroke-linecap="round"/><circle cx="7.9" cy="5.7" r="0.65" fill="#818CF8"/><circle cx="8.9" cy="6.8" r="0.65" fill="#818CF8"/></g>
+    <text x="28" y="18.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.5" font-weight="500" fill="#334155">Gamer at Heart</text>
+  </g>
+  <g transform="translate(293, 160)">
+    <rect width="187" height="28" rx="14" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1"/>
+    <g transform="translate(11, 8)"><path d="M6.8 1.2L2.6 6.6H5.8L5.2 10.8L9.4 5.4H6.2L6.8 1.2Z" fill="none" stroke="#FB923C" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <text x="28" y="18.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.5" font-weight="500" fill="#334155">Inspiration-Driven Builder</text>
+  </g>
+</svg>
