@@ -1,72 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="My Game Gallery — A visual vault of every game &amp; hour that shaped my life.">
-  <defs>
-    <clipPath id="clip-gamegallery-light">
-      <rect x="1" y="1" width="418" height="208" rx="18"/>
-    </clipPath>
-    <linearGradient id="accent-gamegallery-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F97316"/>
-      <stop offset="100%" stop-color="#FB7185"/>
-    </linearGradient>
-    <radialGradient id="glow-gamegallery-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F97316" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2-gamegallery-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="196" viewBox="0 0 420 196" role="img" aria-label="My Game Gallery — A visual vault of every game &amp; hour that shaped my life.">
+  <rect x="1" y="1" width="418" height="194" rx="22" fill="#FFFFFF" stroke="#D1EAE5" stroke-width="1.5"/>
 
-  <g clip-path="url(#clip-gamegallery-light)">
-    <rect x="1" y="1" width="418" height="208" fill="#FFFFFF"/>
-    <circle cx="52" cy="22" r="115" fill="url(#glow-gamegallery-light)"/>
-    <circle cx="385" cy="190" r="110" fill="url(#glow2-gamegallery-light)"/>
-    <rect x="1" y="1" width="418" height="3.5" fill="url(#accent-gamegallery-light)" opacity="0.9"/>
-  </g>
-
-  <rect x="1" y="1" width="418" height="208" rx="18" fill="none" stroke="#E3ECE8" stroke-width="1.2"/>
-
-  <!-- Icon Badge -->
-  <g transform="translate(24, 24)">
-    <rect width="38" height="38" rx="11" fill="#F97316" fill-opacity="0.13" stroke="#F97316" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Soft Icon Badge -->
+  <g transform="translate(24, 22)">
+    <rect width="38" height="38" rx="12" fill="#EAF5F2"/>
     <g transform="translate(9, 9)">
-      <rect x="1.8" y="4.2" width="16.4" height="11.6" rx="4.5" fill="none" stroke="#F97316" stroke-width="1.65"/><path d="M5.5 10H9.1M7.3 8.2V11.8" stroke="#F97316" stroke-width="1.5" stroke-linecap="round"/><circle cx="13.2" cy="9.1" r="1.05" fill="#F97316"/><circle cx="14.9" cy="11.1" r="1.05" fill="#F97316"/>
+      <rect x="1.8" y="4.2" width="16.4" height="11.6" rx="4.5" fill="none" stroke="#4A6B65" stroke-width="1.65"/><path d="M5.5 10H9.1M7.3 8.2V11.8" stroke="#4A6B65" stroke-width="1.5" stroke-linecap="round"/><circle cx="13.2" cy="9.1" r="1.05" fill="#4A6B65"/><circle cx="14.9" cy="11.1" r="1.05" fill="#4A6B65"/>
     </g>
   </g>
 
-  <!-- Title & Domain -->
-  <text x="74" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3" fill="#16202A">My Game Gallery</text>
-  <text x="74" y="56.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11" font-weight="500" fill="#6E7F91">neo-game-gallery.vercel.app</text>
+  <!-- Title -->
+  <text x="74" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.2" fill="#4A6B65">My Game Gallery</text>
 
-  <!-- Subtle Top-Right Link Indicator -->
-  <g transform="translate(368, 28)">
-    <rect width="28" height="28" rx="14" fill="#F4F7F6" stroke="#E3EAE7" stroke-width="1"/>
-    <path d="M10.5 17.5L17.5 10.5M12.2 10.5H17.5V15.8" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-
-  <!-- English Catch & Japanese Subcopy -->
-  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12.1" font-weight="600" fill="#16202A">A visual vault of every game &amp; hour that shaped my life.</text>
-  <text x="24" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#6E7F91">人生で遊んできたゲームとプレイ時間を</text>
-  <text x="24" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.4" font-weight="400" fill="#6E7F91">ずらっと並べるギャラリー（日英対応）</text>
-
-  <!-- Subtle divider -->
-  <line x1="24" y1="151" x2="396" y2="151" stroke="#ECF1EF" stroke-width="1"/>
+  <!-- Description -->
+  <text x="24" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="12" font-weight="700" fill="#4A6B65">A visual vault of every game &amp; hour that shaped my life.</text>
+  <text x="24" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.5" font-weight="500" fill="#7D9A94">人生で遊んできたゲームとプレイ時間を</text>
+  <text x="24" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11.5" font-weight="500" fill="#7D9A94">ずらっと並べるギャラリー（日英対応）</text>
 
   <!-- Tech Stack Pills -->
-  <g transform="translate(24, 164)">
-    <rect width="62" height="23" rx="11.5" fill="#F3F7F6" stroke="#E2ECE8" stroke-width="1"/>
-    <text x="31.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#3B4C5C">Next.js</text>
+  <g transform="translate(24, 148)">
+    <rect width="63" height="24" rx="12" fill="#EAF5F2"/>
+    <text x="31.5" y="15.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="600" fill="#4A6B65">Next.js</text>
   </g>
-  <g transform="translate(92.5, 164)">
-    <rect width="82" height="23" rx="11.5" fill="#F3F7F6" stroke="#E2ECE8" stroke-width="1"/>
-    <text x="41.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#3B4C5C">TypeScript</text>
+  <g transform="translate(94, 148)">
+    <rect width="83" height="24" rx="12" fill="#EAF5F2"/>
+    <text x="41.5" y="15.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="600" fill="#4A6B65">TypeScript</text>
   </g>
-  <g transform="translate(181.0, 164)">
-    <rect width="40" height="23" rx="11.5" fill="#F3F7F6" stroke="#E2ECE8" stroke-width="1"/>
-    <text x="20.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#3B4C5C">i18n</text>
+  <g transform="translate(184, 148)">
+    <rect width="41" height="24" rx="12" fill="#EAF5F2"/>
+    <text x="20.5" y="15.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="600" fill="#4A6B65">i18n</text>
   </g>
-  <g transform="translate(227.5, 164)">
-    <rect width="56" height="23" rx="11.5" fill="#F3F7F6" stroke="#E2ECE8" stroke-width="1"/>
-    <text x="28.0" y="15.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="500" fill="#3B4C5C">Vercel</text>
+  <g transform="translate(232, 148)">
+    <rect width="57" height="24" rx="12" fill="#EAF5F2"/>
+    <text x="28.5" y="15.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif" font-size="10.8" font-weight="600" fill="#4A6B65">Vercel</text>
   </g>
 </svg>
