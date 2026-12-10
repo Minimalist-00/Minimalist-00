@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Neo's Playground — Building what excites me, preserving what matters." src="./assets/light/hero.svg" width="100%" />
+  <img alt="Neo's Playground — Building what excites me, preserving what matters." src="./assets/v2/light/hero.svg" width="100%" />
 </p>
 
 <br />
@@ -13,13 +13,13 @@
 ### ✨ Featured Projects
 
 <p align="center">
-  <img alt="Reminia — Private lifelog for moments & people you never want to forget." src="./assets/light/card-reminia.svg" width="49%" />
-  <img alt="VocaLock — Turn real English phrases into your phone's lock screen." src="./assets/light/card-vocalock.svg" width="49%" />
+  <img alt="Reminia — Private lifelog for moments & people you never want to forget." src="./assets/v2/light/card-reminia.svg" width="49%" />
+  <img alt="VocaLock — Turn real English phrases into your phone's lock screen." src="./assets/v2/light/card-vocalock.svg" width="49%" />
 </p>
 
 <p align="center">
-  <img alt="KNSM Nextplay — Collaborative Tier board & Steam discovery hub for friends." src="./assets/light/card-nextplay.svg" width="49%" />
-  <img alt="My Game Gallery — A visual vault of every game & hour that shaped my life." src="./assets/light/card-game-gallery.svg" width="49%" />
+  <img alt="KNSM Nextplay — Collaborative Tier board & Steam discovery hub for friends." src="./assets/v2/light/card-nextplay.svg" width="49%" />
+  <img alt="My Game Gallery — A visual vault of every game & hour that shaped my life." src="./assets/v2/light/card-game-gallery.svg" width="49%" />
 </p>
 
 <br />
